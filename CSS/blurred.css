@@ -1,0 +1,185 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: black;
+    color: #fff;
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+}
+
+.showcase::after {
+    content: '';
+    height: 100vh;
+    width: 100%;
+    background: url('../img/pexels-negativespace-169573.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    display: block;
+    filter: blur(10px); /* làm mờ phần tử 10px */
+    -webkit-filter: blur(10px); /* thêm webkit giúp tương thích hơn với trình duyệt */
+    transition: all 1000ms; /* tạo hiểu ứng chuyển tiếp mượt 1000ms = 1s */
+}
+
+.showcase:hover::after {
+    filter: blur(0px);
+    -webkit-filter: blur(0px);
+}
+
+
+.showcase:hover .content {
+    filter: blur(2px);
+    -webkit-filter: blur(2px);
+}
+
+.content {
+    position: absolute;
+    z-index: 1;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    transition: all 1000ms;
+}
+
+.content .logo {
+    width: 700px;
+    height: 700px;
+}
+
+.content .title {
+    font-size: 70px;
+    margin-top: 50px;
+}
+
+.content .text {
+    line-height: 70px;
+    margin-top: 30px;
+}
+
+.container {
+    max-width: 80%;
+    height: 800px;
+    overflow: hidden;
+    margin: auto;
+    padding: 8rem 10rem;
+}
+
+.grid-1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 500px;
+}
+
+h3 {
+    padding-bottom: 50px;
+}
+
+.center {
+    text-align: center;
+    margin: auto;
+}
+
+.about {
+    background: #fff;
+    color: #333;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-top: 100px;
+}
+
+.about-text {
+    padding-top: 200px;
+}
+
+.footer {
+    background: none;
+    margin: auto;
+    padding: 100px 0 100px;
+    width: 70%;
+    text-align: center;
+}
+
+.footer p {
+    color: #fff;
+    font-size: 60px;
+    padding-bottom: 30px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.footer a:hover {
+    border-bottom: 1px solid #fff;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 200px;
+}
+
+.footer-content ul {
+    list-style: none;
+}
+
+.footer-content ul li {
+    line-height: 8rem;
+}
+
+
+/* Small Screens 
+@media (max-width: 560px) {
+  .showcase::after {
+    height: 50vh;
+  }
+
+  .content {
+    top: 5%;
+    margin-top: 5px;
+  }
+
+  .content .logo {
+    height: 140px;
+    width: 140px;
+  }
+
+  .content .text {
+    display: none;
+  }
+
+  .grid-1,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .about div {
+    border-bottom: #333 dashed 1px;
+    padding: 1.2rem 1rem;
+  }
+} */
+
+/* Landscape 
+@media (max-height: 500px) {
+  .content .title,
+  .content .text {
+    display: none;
+  }
+
+  .content {
+    top: 0;
+  }
+}  */
